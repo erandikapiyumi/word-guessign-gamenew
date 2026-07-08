@@ -1,1 +1,2 @@
-# word-guessign-gamenew
+# word-guessign-game
+
